@@ -1,0 +1,329 @@
+{
+  "summary": {
+    "total_cves_in_scope": 441,
+    "cves_with_cpe_data": 441,
+    "cves_without_cpe_data": 0,
+    "unique_cpe_entries": 4210,
+    "unique_vendors": 201,
+    "unique_products": 1303
+  },
+  "part_distribution": {
+    "Application": 4643,
+    "Operating System": 2027,
+    "Hardware": 14
+  },
+  "vendor_ranking": [
+    {
+      "vendor": "apache",
+      "cve_count": 37,
+      "unique_products_affected": 24
+    },
+    {
+      "vendor": "oracle",
+      "cve_count": 36,
+      "unique_products_affected": 106
+    },
+    {
+      "vendor": "debian",
+      "cve_count": 20,
+      "unique_products_affected": 1
+    },
+    {
+      "vendor": "vmware",
+      "cve_count": 18,
+      "unique_products_affected": 18
+    },
+    {
+      "vendor": "ivanti",
+      "cve_count": 17,
+      "unique_products_affected": 8
+    },
+    {
+      "vendor": "fedoraproject",
+      "cve_count": 15,
+      "unique_products_affected": 1
+    },
+    {
+      "vendor": "cisco",
+      "cve_count": 15,
+      "unique_products_affected": 89
+    },
+    {
+      "vendor": "microsoft",
+      "cve_count": 14,
+      "unique_products_affected": 31
+    },
+    {
+      "vendor": "netapp",
+      "cve_count": 14,
+      "unique_products_affected": 26
+    },
+    {
+      "vendor": "synacor",
+      "cve_count": 14,
+      "unique_products_affected": 1
+    },
+    {
+      "vendor": "atlassian",
+      "cve_count": 13,
+      "unique_products_affected": 7
+    },
+    {
+      "vendor": "redhat",
+      "cve_count": 12,
+      "unique_products_affected": 37
+    },
+    {
+      "vendor": "adobe",
+      "cve_count": 11,
+      "unique_products_affected": 5
+    },
+    {
+      "vendor": "citrix",
+      "cve_count": 11,
+      "unique_products_affected": 11
+    },
+    {
+      "vendor": "dlink",
+      "cve_count": 10,
+      "unique_products_affected": 50
+    },
+    {
+      "vendor": "fortinet",
+      "cve_count": 9,
+      "unique_products_affected": 6
+    },
+    {
+      "vendor": "paloaltonetworks",
+      "cve_count": 8,
+      "unique_products_affected": 2
+    },
+    {
+      "vendor": "sonicwall",
+      "cve_count": 7,
+      "unique_products_affected": 18
+    },
+    {
+      "vendor": "solarwinds",
+      "cve_count": 7,
+      "unique_products_affected": 3
+    },
+    {
+      "vendor": "zohocorp",
+      "cve_count": 7,
+      "unique_products_affected": 23
+    }
+  ],
+  "product_ranking": [
+    {
+      "vendor": "debian",
+      "product": "debian_linux",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 20
+    },
+    {
+      "vendor": "fedoraproject",
+      "product": "fedora",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 15
+    },
+    {
+      "vendor": "synacor",
+      "product": "zimbra_collaboration_suite",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 14
+    },
+    {
+      "vendor": "oracle",
+      "product": "weblogic_server",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 13
+    },
+    {
+      "vendor": "adobe",
+      "product": "coldfusion",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 8
+    },
+    {
+      "vendor": "atlassian",
+      "product": "confluence_server",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 8
+    },
+    {
+      "vendor": "vmware",
+      "product": "vcenter_server",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 7
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_server",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 6
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_server_aus",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 6
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_workstation",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 6
+    },
+    {
+      "vendor": "apache",
+      "product": "struts",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 6
+    },
+    {
+      "vendor": "oracle",
+      "product": "mysql_enterprise_monitor",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 6
+    },
+    {
+      "vendor": "vmware",
+      "product": "cloud_foundation",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 6
+    },
+    {
+      "vendor": "atlassian",
+      "product": "confluence_data_center",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 6
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_desktop",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 5
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_eus",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 5
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_for_ibm_z_systems",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 5
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_for_power_big_endian",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 5
+    },
+    {
+      "vendor": "redhat",
+      "product": "enterprise_linux_server_tus",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_access_policy_manager",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_advanced_firewall_manager",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_analytics",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_application_acceleration_manager",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_application_security_manager",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_global_traffic_manager",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_link_controller",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_local_traffic_manager",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "f5",
+      "product": "big-ip_policy_enforcement_manager",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "oracle",
+      "product": "instantis_enterprisetrack",
+      "part": "a",
+      "part_label": "Application",
+      "cve_count": 5
+    },
+    {
+      "vendor": "paloaltonetworks",
+      "product": "pan-os",
+      "part": "o",
+      "part_label": "Operating System",
+      "cve_count": 5
+    }
+  ]
+}

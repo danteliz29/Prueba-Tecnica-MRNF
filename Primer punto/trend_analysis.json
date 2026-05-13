@@ -1,0 +1,1003 @@
+{
+  "scope": "intersection",
+  "selected_records": 441,
+  "intersection_records": 441,
+  "kev_trend": {
+    "label": "CISA KEV additions",
+    "monthly_counts": [
+      {
+        "month": "2021-11",
+        "count": 83
+      },
+      {
+        "month": "2021-12",
+        "count": 12
+      },
+      {
+        "month": "2022-01",
+        "count": 22
+      },
+      {
+        "month": "2022-02",
+        "count": 11
+      },
+      {
+        "month": "2022-03",
+        "count": 37
+      },
+      {
+        "month": "2022-04",
+        "count": 10
+      },
+      {
+        "month": "2022-05",
+        "count": 4
+      },
+      {
+        "month": "2022-06",
+        "count": 4
+      },
+      {
+        "month": "2022-07",
+        "count": 1
+      },
+      {
+        "month": "2022-08",
+        "count": 9
+      },
+      {
+        "month": "2022-09",
+        "count": 7
+      },
+      {
+        "month": "2022-10",
+        "count": 2
+      },
+      {
+        "month": "2022-11",
+        "count": 1
+      },
+      {
+        "month": "2022-12",
+        "count": 1
+      },
+      {
+        "month": "2023-01",
+        "count": 2
+      },
+      {
+        "month": "2023-02",
+        "count": 7
+      },
+      {
+        "month": "2023-03",
+        "count": 4
+      },
+      {
+        "month": "2023-04",
+        "count": 4
+      },
+      {
+        "month": "2023-05",
+        "count": 4
+      },
+      {
+        "month": "2023-06",
+        "count": 3
+      },
+      {
+        "month": "2023-07",
+        "count": 6
+      },
+      {
+        "month": "2023-08",
+        "count": 3
+      },
+      {
+        "month": "2023-09",
+        "count": 2
+      },
+      {
+        "month": "2023-10",
+        "count": 7
+      },
+      {
+        "month": "2023-11",
+        "count": 8
+      },
+      {
+        "month": "2023-12",
+        "count": 2
+      },
+      {
+        "month": "2024-01",
+        "count": 12
+      },
+      {
+        "month": "2024-02",
+        "count": 1
+      },
+      {
+        "month": "2024-03",
+        "count": 5
+      },
+      {
+        "month": "2024-04",
+        "count": 4
+      },
+      {
+        "month": "2024-05",
+        "count": 5
+      },
+      {
+        "month": "2024-06",
+        "count": 4
+      },
+      {
+        "month": "2024-07",
+        "count": 7
+      },
+      {
+        "month": "2024-08",
+        "count": 6
+      },
+      {
+        "month": "2024-09",
+        "count": 10
+      },
+      {
+        "month": "2024-10",
+        "count": 4
+      },
+      {
+        "month": "2024-11",
+        "count": 10
+      },
+      {
+        "month": "2024-12",
+        "count": 6
+      },
+      {
+        "month": "2025-01",
+        "count": 6
+      },
+      {
+        "month": "2025-02",
+        "count": 7
+      },
+      {
+        "month": "2025-03",
+        "count": 10
+      },
+      {
+        "month": "2025-04",
+        "count": 4
+      },
+      {
+        "month": "2025-05",
+        "count": 9
+      },
+      {
+        "month": "2025-06",
+        "count": 4
+      },
+      {
+        "month": "2025-07",
+        "count": 11
+      },
+      {
+        "month": "2025-08",
+        "count": 2
+      },
+      {
+        "month": "2025-09",
+        "count": 4
+      },
+      {
+        "month": "2025-10",
+        "count": 12
+      },
+      {
+        "month": "2025-11",
+        "count": 5
+      },
+      {
+        "month": "2025-12",
+        "count": 5
+      },
+      {
+        "month": "2026-01",
+        "count": 7
+      },
+      {
+        "month": "2026-02",
+        "count": 8
+      },
+      {
+        "month": "2026-03",
+        "count": 9
+      },
+      {
+        "month": "2026-04",
+        "count": 8
+      }
+    ],
+    "trend_signals": [
+      {
+        "label": "CISA KEV additions",
+        "month": "2022-03",
+        "date": "2022-03-01",
+        "current_count": 37,
+        "previous_3_month_average": 15.0,
+        "ratio_vs_previous_average": 2.47
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2022-08",
+        "date": "2022-08-01",
+        "current_count": 9,
+        "previous_3_month_average": 3.0,
+        "ratio_vs_previous_average": 3.0
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2022-09",
+        "date": "2022-09-01",
+        "current_count": 7,
+        "previous_3_month_average": 4.67,
+        "ratio_vs_previous_average": 1.5
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2023-02",
+        "date": "2023-02-01",
+        "current_count": 7,
+        "previous_3_month_average": 1.33,
+        "ratio_vs_previous_average": 5.25
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2023-07",
+        "date": "2023-07-01",
+        "current_count": 6,
+        "previous_3_month_average": 3.67,
+        "ratio_vs_previous_average": 1.64
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2023-10",
+        "date": "2023-10-01",
+        "current_count": 7,
+        "previous_3_month_average": 3.67,
+        "ratio_vs_previous_average": 1.91
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2023-11",
+        "date": "2023-11-01",
+        "current_count": 8,
+        "previous_3_month_average": 4.0,
+        "ratio_vs_previous_average": 2.0
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2024-01",
+        "date": "2024-01-01",
+        "current_count": 12,
+        "previous_3_month_average": 5.67,
+        "ratio_vs_previous_average": 2.12
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2024-05",
+        "date": "2024-05-01",
+        "current_count": 5,
+        "previous_3_month_average": 3.33,
+        "ratio_vs_previous_average": 1.5
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2024-07",
+        "date": "2024-07-01",
+        "current_count": 7,
+        "previous_3_month_average": 4.33,
+        "ratio_vs_previous_average": 1.62
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2024-09",
+        "date": "2024-09-01",
+        "current_count": 10,
+        "previous_3_month_average": 5.67,
+        "ratio_vs_previous_average": 1.76
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2024-11",
+        "date": "2024-11-01",
+        "current_count": 10,
+        "previous_3_month_average": 6.67,
+        "ratio_vs_previous_average": 1.5
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2025-03",
+        "date": "2025-03-01",
+        "current_count": 10,
+        "previous_3_month_average": 6.33,
+        "ratio_vs_previous_average": 1.58
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2025-07",
+        "date": "2025-07-01",
+        "current_count": 11,
+        "previous_3_month_average": 5.67,
+        "ratio_vs_previous_average": 1.94
+      },
+      {
+        "label": "CISA KEV additions",
+        "month": "2025-10",
+        "date": "2025-10-01",
+        "current_count": 12,
+        "previous_3_month_average": 5.67,
+        "ratio_vs_previous_average": 2.12
+      }
+    ]
+  },
+  "nvd_trend": {
+    "label": "NVD published dates",
+    "monthly_counts": [
+      {
+        "month": "2007-09",
+        "count": 1
+      },
+      {
+        "month": "2009-03",
+        "count": 1
+      },
+      {
+        "month": "2010-08",
+        "count": 1
+      },
+      {
+        "month": "2012-05",
+        "count": 1
+      },
+      {
+        "month": "2013-07",
+        "count": 1
+      },
+      {
+        "month": "2014-07",
+        "count": 1
+      },
+      {
+        "month": "2014-09",
+        "count": 1
+      },
+      {
+        "month": "2014-10",
+        "count": 1
+      },
+      {
+        "month": "2015-02",
+        "count": 1
+      },
+      {
+        "month": "2015-04",
+        "count": 2
+      },
+      {
+        "month": "2016-01",
+        "count": 1
+      },
+      {
+        "month": "2016-06",
+        "count": 2
+      },
+      {
+        "month": "2016-12",
+        "count": 2
+      },
+      {
+        "month": "2017-01",
+        "count": 1
+      },
+      {
+        "month": "2017-03",
+        "count": 3
+      },
+      {
+        "month": "2017-04",
+        "count": 2
+      },
+      {
+        "month": "2017-05",
+        "count": 2
+      },
+      {
+        "month": "2017-06",
+        "count": 1
+      },
+      {
+        "month": "2017-07",
+        "count": 2
+      },
+      {
+        "month": "2017-08",
+        "count": 1
+      },
+      {
+        "month": "2017-09",
+        "count": 2
+      },
+      {
+        "month": "2017-10",
+        "count": 3
+      },
+      {
+        "month": "2017-12",
+        "count": 2
+      },
+      {
+        "month": "2018-01",
+        "count": 1
+      },
+      {
+        "month": "2018-03",
+        "count": 4
+      },
+      {
+        "month": "2018-04",
+        "count": 2
+      },
+      {
+        "month": "2018-05",
+        "count": 2
+      },
+      {
+        "month": "2018-06",
+        "count": 2
+      },
+      {
+        "month": "2018-07",
+        "count": 1
+      },
+      {
+        "month": "2018-08",
+        "count": 2
+      },
+      {
+        "month": "2018-09",
+        "count": 1
+      },
+      {
+        "month": "2018-11",
+        "count": 1
+      },
+      {
+        "month": "2018-12",
+        "count": 2
+      },
+      {
+        "month": "2019-01",
+        "count": 1
+      },
+      {
+        "month": "2019-02",
+        "count": 3
+      },
+      {
+        "month": "2019-03",
+        "count": 7
+      },
+      {
+        "month": "2019-04",
+        "count": 5
+      },
+      {
+        "month": "2019-05",
+        "count": 4
+      },
+      {
+        "month": "2019-06",
+        "count": 2
+      },
+      {
+        "month": "2019-07",
+        "count": 4
+      },
+      {
+        "month": "2019-08",
+        "count": 4
+      },
+      {
+        "month": "2019-09",
+        "count": 3
+      },
+      {
+        "month": "2019-10",
+        "count": 1
+      },
+      {
+        "month": "2019-12",
+        "count": 10
+      },
+      {
+        "month": "2020-01",
+        "count": 2
+      },
+      {
+        "month": "2020-02",
+        "count": 6
+      },
+      {
+        "month": "2020-03",
+        "count": 7
+      },
+      {
+        "month": "2020-04",
+        "count": 4
+      },
+      {
+        "month": "2020-05",
+        "count": 3
+      },
+      {
+        "month": "2020-06",
+        "count": 2
+      },
+      {
+        "month": "2020-07",
+        "count": 8
+      },
+      {
+        "month": "2020-08",
+        "count": 3
+      },
+      {
+        "month": "2020-09",
+        "count": 3
+      },
+      {
+        "month": "2020-10",
+        "count": 5
+      },
+      {
+        "month": "2020-11",
+        "count": 3
+      },
+      {
+        "month": "2020-12",
+        "count": 3
+      },
+      {
+        "month": "2021-01",
+        "count": 2
+      },
+      {
+        "month": "2021-02",
+        "count": 9
+      },
+      {
+        "month": "2021-03",
+        "count": 4
+      },
+      {
+        "month": "2021-04",
+        "count": 3
+      },
+      {
+        "month": "2021-05",
+        "count": 6
+      },
+      {
+        "month": "2021-06",
+        "count": 1
+      },
+      {
+        "month": "2021-07",
+        "count": 5
+      },
+      {
+        "month": "2021-08",
+        "count": 8
+      },
+      {
+        "month": "2021-09",
+        "count": 11
+      },
+      {
+        "month": "2021-10",
+        "count": 7
+      },
+      {
+        "month": "2021-11",
+        "count": 3
+      },
+      {
+        "month": "2021-12",
+        "count": 7
+      },
+      {
+        "month": "2022-01",
+        "count": 3
+      },
+      {
+        "month": "2022-02",
+        "count": 6
+      },
+      {
+        "month": "2022-03",
+        "count": 3
+      },
+      {
+        "month": "2022-04",
+        "count": 8
+      },
+      {
+        "month": "2022-05",
+        "count": 3
+      },
+      {
+        "month": "2022-06",
+        "count": 1
+      },
+      {
+        "month": "2022-07",
+        "count": 4
+      },
+      {
+        "month": "2022-08",
+        "count": 3
+      },
+      {
+        "month": "2022-09",
+        "count": 4
+      },
+      {
+        "month": "2022-10",
+        "count": 2
+      },
+      {
+        "month": "2022-12",
+        "count": 1
+      },
+      {
+        "month": "2023-01",
+        "count": 4
+      },
+      {
+        "month": "2023-02",
+        "count": 5
+      },
+      {
+        "month": "2023-03",
+        "count": 4
+      },
+      {
+        "month": "2023-04",
+        "count": 6
+      },
+      {
+        "month": "2023-05",
+        "count": 2
+      },
+      {
+        "month": "2023-06",
+        "count": 3
+      },
+      {
+        "month": "2023-07",
+        "count": 8
+      },
+      {
+        "month": "2023-08",
+        "count": 7
+      },
+      {
+        "month": "2023-09",
+        "count": 3
+      },
+      {
+        "month": "2023-10",
+        "count": 9
+      },
+      {
+        "month": "2023-11",
+        "count": 2
+      },
+      {
+        "month": "2024-01",
+        "count": 7
+      },
+      {
+        "month": "2024-02",
+        "count": 2
+      },
+      {
+        "month": "2024-03",
+        "count": 5
+      },
+      {
+        "month": "2024-04",
+        "count": 5
+      },
+      {
+        "month": "2024-05",
+        "count": 5
+      },
+      {
+        "month": "2024-06",
+        "count": 4
+      },
+      {
+        "month": "2024-07",
+        "count": 6
+      },
+      {
+        "month": "2024-08",
+        "count": 8
+      },
+      {
+        "month": "2024-09",
+        "count": 4
+      },
+      {
+        "month": "2024-10",
+        "count": 7
+      },
+      {
+        "month": "2024-11",
+        "count": 3
+      },
+      {
+        "month": "2024-12",
+        "count": 4
+      },
+      {
+        "month": "2025-01",
+        "count": 8
+      },
+      {
+        "month": "2025-02",
+        "count": 4
+      },
+      {
+        "month": "2025-03",
+        "count": 6
+      },
+      {
+        "month": "2025-04",
+        "count": 7
+      },
+      {
+        "month": "2025-05",
+        "count": 6
+      },
+      {
+        "month": "2025-06",
+        "count": 4
+      },
+      {
+        "month": "2025-07",
+        "count": 6
+      },
+      {
+        "month": "2025-08",
+        "count": 3
+      },
+      {
+        "month": "2025-09",
+        "count": 4
+      },
+      {
+        "month": "2025-10",
+        "count": 5
+      },
+      {
+        "month": "2025-11",
+        "count": 4
+      },
+      {
+        "month": "2025-12",
+        "count": 8
+      },
+      {
+        "month": "2026-01",
+        "count": 4
+      },
+      {
+        "month": "2026-02",
+        "count": 3
+      },
+      {
+        "month": "2026-03",
+        "count": 2
+      },
+      {
+        "month": "2026-04",
+        "count": 4
+      }
+    ],
+    "trend_signals": [
+      {
+        "label": "NVD published dates",
+        "month": "2017-03",
+        "date": "2017-03-01",
+        "current_count": 3,
+        "previous_3_month_average": 1.67,
+        "ratio_vs_previous_average": 1.8
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2017-10",
+        "date": "2017-10-01",
+        "current_count": 3,
+        "previous_3_month_average": 1.67,
+        "ratio_vs_previous_average": 1.8
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2018-03",
+        "date": "2018-03-01",
+        "current_count": 4,
+        "previous_3_month_average": 2.0,
+        "ratio_vs_previous_average": 2.0
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2019-02",
+        "date": "2019-02-01",
+        "current_count": 3,
+        "previous_3_month_average": 1.33,
+        "ratio_vs_previous_average": 2.25
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2019-03",
+        "date": "2019-03-01",
+        "current_count": 7,
+        "previous_3_month_average": 2.0,
+        "ratio_vs_previous_average": 3.5
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2019-12",
+        "date": "2019-12-01",
+        "current_count": 10,
+        "previous_3_month_average": 2.67,
+        "ratio_vs_previous_average": 3.75
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2020-07",
+        "date": "2020-07-01",
+        "current_count": 8,
+        "previous_3_month_average": 3.0,
+        "ratio_vs_previous_average": 2.67
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2021-02",
+        "date": "2021-02-01",
+        "current_count": 9,
+        "previous_3_month_average": 2.67,
+        "ratio_vs_previous_average": 3.38
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2021-07",
+        "date": "2021-07-01",
+        "current_count": 5,
+        "previous_3_month_average": 3.33,
+        "ratio_vs_previous_average": 1.5
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2021-08",
+        "date": "2021-08-01",
+        "current_count": 8,
+        "previous_3_month_average": 4.0,
+        "ratio_vs_previous_average": 2.0
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2021-09",
+        "date": "2021-09-01",
+        "current_count": 11,
+        "previous_3_month_average": 4.67,
+        "ratio_vs_previous_average": 2.36
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2022-04",
+        "date": "2022-04-01",
+        "current_count": 8,
+        "previous_3_month_average": 4.0,
+        "ratio_vs_previous_average": 2.0
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2022-09",
+        "date": "2022-09-01",
+        "current_count": 4,
+        "previous_3_month_average": 2.67,
+        "ratio_vs_previous_average": 1.5
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2023-01",
+        "date": "2023-01-01",
+        "current_count": 4,
+        "previous_3_month_average": 2.33,
+        "ratio_vs_previous_average": 1.71
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2023-02",
+        "date": "2023-02-01",
+        "current_count": 5,
+        "previous_3_month_average": 2.33,
+        "ratio_vs_previous_average": 2.14
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2023-07",
+        "date": "2023-07-01",
+        "current_count": 8,
+        "previous_3_month_average": 3.67,
+        "ratio_vs_previous_average": 2.18
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2023-08",
+        "date": "2023-08-01",
+        "current_count": 7,
+        "previous_3_month_average": 4.33,
+        "ratio_vs_previous_average": 1.62
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2023-10",
+        "date": "2023-10-01",
+        "current_count": 9,
+        "previous_3_month_average": 6.0,
+        "ratio_vs_previous_average": 1.5
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2024-01",
+        "date": "2024-01-01",
+        "current_count": 7,
+        "previous_3_month_average": 4.67,
+        "ratio_vs_previous_average": 1.5
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2024-08",
+        "date": "2024-08-01",
+        "current_count": 8,
+        "previous_3_month_average": 5.0,
+        "ratio_vs_previous_average": 1.6
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2025-01",
+        "date": "2025-01-01",
+        "current_count": 8,
+        "previous_3_month_average": 4.67,
+        "ratio_vs_previous_average": 1.71
+      },
+      {
+        "label": "NVD published dates",
+        "month": "2025-12",
+        "date": "2025-12-01",
+        "current_count": 8,
+        "previous_3_month_average": 4.33,
+        "ratio_vs_previous_average": 1.85
+      }
+    ]
+  }
+}
